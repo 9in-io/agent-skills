@@ -44,7 +44,7 @@ import { createProtectedResource } from "@9in-io/sdk/server";
 
 const mcp = createProtectedResource({
   resource: "http://localhost:8787/mcp", // the API identifier in 9in
-  issuer: process.env.NINE_ISSUER!,
+  issuer: "https://<tenant>-sandbox.9in.app", // the tenant's issuer from create_tenant
   scopes: ["files:read", "files:write"],
   resourceName: "Acme Files",
 });
