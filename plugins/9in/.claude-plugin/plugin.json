@@ -1,6 +1,6 @@
 {
   "name": "9in",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Add sign-in to apps and OAuth to MCP servers with 9in (hosted login, OAuth 2.1, OpenID Connect), and work in your 9in account through its MCP server.",
   "author": {
     "name": "9in",

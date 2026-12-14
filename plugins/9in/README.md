@@ -4,8 +4,8 @@ Skills and an MCP server that let coding agents (Claude Code, Claude, Cursor, VS
 others) add sign-in to apps and OAuth to MCP servers with [9in](https://9in.io): hosted login,
 OAuth 2.1 and OpenID Connect, on your domain and in your design.
 
-An agent can start without a 9in account: it gets a working sandbox tenant in one request, and
-you keep it later from a link.
+The skills work through the 9in connector that the plugin includes: the first time, Claude opens
+9in's sign-in page, where you sign in or create a free account.
 
 ## What's inside
 
@@ -44,17 +44,17 @@ under **Apps with access** on your 9in account page.
 
 ## What is sent where
 
-- **The MCP server** (`https://app.9in.io/mcp`) acts in your 9in account with the access you
+- **The skills** set up and change tenants only through the 9in connector below; they send nothing
+  anywhere else, and install 9in's SDK packages from npm, Packagist, PyPI, Go modules or NuGet.
+- **The 9in connector** (`https://app.9in.io/mcp`) acts in your 9in account with the access you
   allowed when you connected it. It never returns secrets from your existing tenants; new client
   secrets are handed over once, when a tenant is created or a change you confirmed is applied.
-- **The skills**, when no 9in account is connected, can make a sandbox tenant with one request to
-  `https://app.9in.io/api/instant/tenants`. It sends the project's name, the application names
-  and types, their local redirect URLs (http://localhost…) and, for an MCP server, the API's URL
-  and scopes. No personal data. The tenant is deleted after 72 hours unless you claim it.
-- **The skills** read documentation from `https://9in.io` (no data sent).
 
 9in keeps tenant settings for as long as the tenant exists; see the
 [privacy policy](https://9in.io/privacy).
+
+Without the plugin, coding agents can also start before you have an account, with the 9in CLI's
+`9in connect --no-account`: see [Build with AI](https://9in.io/docs/build-with-ai).
 
 ## Links
 
