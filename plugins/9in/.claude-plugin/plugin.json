@@ -18,5 +18,7 @@
     "mcp",
     "authorization"
   ],
-  "privacyPolicyUrl": "https://9in.io/privacy"
+  "privacyPolicyUrl": "https://9in.io/privacy",
+  "supportUrl": "mailto:support@9in.io",
+  "termsOfServiceUrl": "https://9in.io/terms"
 }
