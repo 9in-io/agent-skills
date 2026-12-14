@@ -42,6 +42,20 @@ URLs only, and turns every other change (production URLs, webhooks, your user da
 into a link that you review and confirm in the console. You can remove its access at any time
 under **Apps with access** on your 9in account page.
 
+## What is sent where
+
+- **The MCP server** (`https://app.9in.io/mcp`) acts in your 9in account with the access you
+  allowed when you connected it. It never returns secrets from your existing tenants; new client
+  secrets are handed over once, when a tenant is created or a change you confirmed is applied.
+- **The skills**, when no 9in account is connected, can make a sandbox tenant with one request to
+  `https://app.9in.io/api/instant/tenants`. It sends the project's name, the application names
+  and types, their local redirect URLs (http://localhost…) and, for an MCP server, the API's URL
+  and scopes. No personal data. The tenant is deleted after 72 hours unless you claim it.
+- **The skills** read documentation from `https://9in.io` (no data sent).
+
+9in keeps tenant settings for as long as the tenant exists; see the
+[privacy policy](https://9in.io/privacy).
+
 ## Links
 
 - Documentation for agents: https://9in.io/llms.txt
