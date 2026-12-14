@@ -31,6 +31,9 @@ Other agents: copy `plugins/9in/skills/*` into the agent's skills folder, and ad
 `https://app.9in.io/mcp` (Streamable HTTP) in its MCP settings. See
 [Build with AI](https://9in.io/docs/build-with-ai) for Claude, Cursor and VS Code.
 
+The MCP server is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io)
+as `io.9in/9in` (`server.json` in this repository).
+
 ## How the MCP server keeps you in control
 
 An agent can be talked into things by what it reads, so the server can't change anything that
