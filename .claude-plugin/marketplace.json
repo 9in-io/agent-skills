@@ -1,0 +1,16 @@
+{
+  "name": "9in",
+  "owner": { "name": "9in", "url": "https://9in.io" },
+  "metadata": {
+    "description": "9in's plugins for coding agents: hosted login, OAuth 2.1 and OpenID Connect for apps, APIs and MCP servers."
+  },
+  "plugins": [
+    {
+      "name": "9in",
+      "source": "./plugins/9in",
+      "description": "Add sign-in to apps and OAuth to MCP servers with 9in, and work in your 9in account through its MCP server.",
+      "category": "security",
+      "homepage": "https://9in.io/docs/build-with-ai"
+    }
+  ]
+}

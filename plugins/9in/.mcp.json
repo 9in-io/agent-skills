@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "9in": {
+      "type": "http",
+      "url": "https://app.9in.io/mcp"
+    }
+  }
+}

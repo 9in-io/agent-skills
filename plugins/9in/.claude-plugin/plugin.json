@@ -1,0 +1,22 @@
+{
+  "name": "9in",
+  "version": "1.0.0",
+  "description": "Add sign-in to apps and OAuth to MCP servers with 9in (hosted login, OAuth 2.1, OpenID Connect), and work in your 9in account through its MCP server.",
+  "author": {
+    "name": "9in",
+    "url": "https://9in.io"
+  },
+  "homepage": "https://9in.io/docs/build-with-ai",
+  "repository": "https://github.com/9in-io/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "authentication",
+    "login",
+    "oauth",
+    "openid-connect",
+    "sso",
+    "mcp",
+    "authorization"
+  ],
+  "privacyPolicyUrl": "https://9in.io/privacy"
+}
