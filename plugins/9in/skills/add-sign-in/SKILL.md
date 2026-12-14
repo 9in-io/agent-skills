@@ -24,10 +24,10 @@ Otherwise call the 9in connector's `create_tenant` tool with the project's name 
 `"web_origins": ["http://localhost:<port>"]`), `native` for mobile and desktop apps. Redirect URIs
 must be local for a new tenant.
 
-Write the result to the project's `.env` (`.env.local` for Next.js and Vite): `sandbox_issuer` as
-`NINE_ISSUER` while developing, the application's `client_id` as `NINE_CLIENT_ID`, its
-`client_secret` as `NINE_CLIENT_SECRET` (web apps only) and `connection_id` as
-`NINE_CONNECTION_ID`. Never print secrets or put them in code; make sure `.env` is in `.gitignore`.
+Write the result to the project's `.env` (`.env.local` for Next.js and Vite), under the names
+the 9in package's README uses: the `sandbox_issuer` while developing, the application's client ID
+and, for web apps, its client secret, and the `connection_id`. The secret stays in that file: never
+print it, put it in code or send it anywhere, and make sure `.env` is in `.gitignore`.
 In the sandbox any password signs in and one-time codes are `000000`.
 
 ## 2. Integrate
@@ -56,8 +56,7 @@ sign in once against the sandbox to check.
 
 - Browser and mobile apps are public clients: authorization code + PKCE (S256), never a client
   secret in front-end code. Server apps keep the secret on the server.
-- The issuer has no path (`https://<tenant>.9in.app`); read endpoints from
-  `<issuer>/.well-known/openid-configuration`.
+- The issuer has no path; read endpoints from `<issuer>/.well-known/openid-configuration`.
 - Send access tokens to APIs and verify them there (signature from the JWKS, `iss`, `aud`,
   `exp`, scopes, and the key's own algorithm, not a hard-coded RS256). Ask for an API's tokens
   with `audience=<API identifier>`. ID tokens are for the app only.
